@@ -4,7 +4,7 @@ Công đoạn xử lý gỗ thông để làm [pallet gô](http://palletgoviettr
 
 Gỗ thông sau khi mua về sẽ được xử lý bằng cách phơi để cho hơi nước, độ ẩm trong cây thoát hết ra ngoài. Gỗ cần phải đạt được độ khô nhất định để tránh làm hỏng đến các thanh pallet khi tạo hình. 
 
-![http://palletgoviettruonghai.com/system/html/PALLET-GO-001-66524fc9.jpg](pallet go)
+![pallet go](http://palletgoviettruonghai.com/system/html/PALLET-GO-001-66524fc9.jpg)
 + Tẩm sấy
 
 Đây là công đoạn quan trọng nhất để đảm bảo chất lượng gỗ làm pallet, việc tẩm sấy giúp các thớ gỗ ổn định, có sự liên kết với nhau chặt chẽ hơn. Các thớ gỗ sẽ trở nên dẻo dai, chắc và có khả năng chịu được va đập.
