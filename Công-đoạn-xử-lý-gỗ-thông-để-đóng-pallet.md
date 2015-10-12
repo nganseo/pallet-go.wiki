@@ -1,4 +1,4 @@
-Công đoạn xử lý gỗ thông để làm [pallet gô](http://palletgoviettruonghai.com/)
+Công đoạn xử lý gỗ thông để làm [pallet gỗ](http://palletgoviettruonghai.com/)
 
 + Phơi thoát hơi nước trong thân cây
 
